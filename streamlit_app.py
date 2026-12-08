@@ -79,12 +79,12 @@ st.markdown("""
 
 <style>
     .stApp {
-        background-color: #F3EBDD;
-        color: #211E1D;
+        background-color: #EDE7DA;
+        color: #2B2421;
     }
 
     [data-testid="stHeader"] {
-        background-color: #F3EBDD;
+        background-color: #EDE7DA;
     }
 
     .block-container {
@@ -94,7 +94,7 @@ st.markdown("""
     }
 
     h1, h2, h3 {
-        color: #7A1F35;
+        color: #5B0808;
         font-family: sans-serif;
     }
 
@@ -102,17 +102,17 @@ st.markdown("""
         font-size: 38px;
         font-weight: 900;
         letter-spacing: -2px;
-        color: #7A1F35;
+        color: #5B0808;
     }
 
     .tagline {
-        color: #7A1F35;
+        color: #5B0808;
         font-size: 15px;
         letter-spacing: 1px;
     }
 
     .hero {
-        background-color: #7A1F35;
+        background-color: #5B0808;
         padding: 35px;
         border-radius: 14px;
         margin-top: 15px;
@@ -126,7 +126,7 @@ st.markdown("""
     }
 
     .hero p {
-        color: #F3EBDD;
+        color: #EDE7DA;
         font-size: 16px;
     }
 
@@ -147,8 +147,8 @@ st.markdown("""
     
     div.stButton > button {
         border-radius: 8px;
-        border: 2px solid #7A1F35;
-        background-color: #7A1F35 !important;
+        border: 2px solid #5B0808;
+        background-color: #5B0808 !important;
         color: #FFFFFF !important;
         font-weight: 700;
         padding: 0.6rem 1.2rem;
@@ -157,14 +157,14 @@ st.markdown("""
     div.stButton > button:hover {
         background-color: #F28C28 !important;
         border-color: #F28C28 !important;
-        color: #211E1D !important;
+        color: #2B2421 !important;
     }
 
 
     div.stButton > button:hover {
         background-color: #F28C28;
         border-color: #F28C28;
-        color: #211E1D !important;
+        color: #2B2421 !important;
     }
 
     div[data-testid="stTextInput"] input,
@@ -175,7 +175,7 @@ st.markdown("""
 
     .footer {
         text-align: center;
-        color: #7A1F35;
+        color: #5B0808;
         padding: 30px;
         font-size: 13px;
     }
@@ -186,14 +186,14 @@ st.markdown("""
     [data-testid="stWidgetLabel"] label,
     .stRadio label p,
     .stCheckbox label p {
-        color: #211E1D !important;
+        color: #2B2421 !important;
         opacity: 1 !important;
         font-weight: 600 !important;
     }
 
     /* Navigation text */
     div[role="radiogroup"] label p {
-        color: #211E1D !important;
+        color: #2B2421 !important;
         opacity: 1 !important;
     }
 
@@ -204,13 +204,13 @@ st.markdown("""
     }
 
     div[data-baseweb="select"] * {
-        color: #211E1D !important;
+        color: #2B2421 !important;
     }
 
     /* Text input fields */
     input,
     textarea {
-        color: #211E1D !important;
+        color: #2B2421 !important;
         background-color: #FFFFFF !important;
     }
 
@@ -225,7 +225,7 @@ st.markdown("""
     .stApp,
     .stApp p,
     .stApp span {
-        color: #211E1D;
+        color: #2B2421;
     }
 
     /* Keep buttons readable */
@@ -234,9 +234,9 @@ st.markdown("""
     }
 /* Make Submit Listing button stand out */
 div[data-testid="stFormSubmitButton"] button {
-    background-color: #7A1F35 !important;
+    background-color: #5B0808 !important;
     color: #FFFFFF !important;
-    border: 2px solid #7A1F35 !important;
+    border: 2px solid #5B0808 !important;
     border-radius: 10px !important;
     font-weight: 800 !important;
     padding: 0.7rem 1.5rem !important;
@@ -244,22 +244,22 @@ div[data-testid="stFormSubmitButton"] button {
 
 div[data-testid="stFormSubmitButton"] button:hover {
     background-color: #F28C28 !important;
-    color: #211E1D !important;
+    color: #2B2421 !important;
     border-color: #F28C28 !important;
 }
 
 /* Style the clothing photo upload area */
 div[data-testid="stFileUploader"] section {
-    background-color: #F3EBDD !important;
-    border: 2px dashed #7A1F35 !important;
+    background-color: #EDE7DA !important;
+    border: 2px dashed #5B0808 !important;
     border-radius: 10px !important;
 }
 
 /* Style the Upload button */
 div[data-testid="stFileUploader"] button {
-    background-color: #7A1F35 !important;
+    background-color: #5B0808 !important;
     color: #FFFFFF !important;
-    border: 2px solid #7A1F35 !important;
+    border: 2px solid #5B0808 !important;
     border-radius: 8px !important;
     font-weight: 700 !important;
 }
@@ -275,9 +275,23 @@ div[data-testid="stFileUploader"] button:hover {
 
 /* Make upload instructions readable */
 div[data-testid="stFileUploader"] small {
-    color: #211E1D !important;
+    color: #2B2421 !important;
+}
+/* Make text white on all burgundy buttons */
+.stButton > button,
+div[data-testid="stFormSubmitButton"] button,
+.st-key-signin_button button {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
 }
 
+/* Make sure text inside buttons is also white */
+.stButton > button *,
+div[data-testid="stFormSubmitButton"] button *,
+.st-key-signin_button button * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -331,13 +345,20 @@ except Exception as e:
 # -------------------------
 # HEADER
 # -------------------------
+# HEADER
+logo_col, signin_col = st.columns([5, 1])
 
-st.markdown('<div class="brand">VT CLOSET.</div>', unsafe_allow_html=True)
+with logo_col:
+    st.image(
+        "assets/vt-closet-banner.png",
+        use_container_width=True
+    )
 
-st.markdown(
-    '<div class="tagline">YOUR CAMPUS CLOSET, REIMAGINED.</div>',
-    unsafe_allow_html=True
-)
+with signin_col:
+    st.write("")
+    st.write("")
+    if st.button("Sign In", key="signin_button", use_container_width=True):
+        st.session_state["nav_page"] = "Sign In"
 
 st.write("")
 
@@ -364,14 +385,39 @@ st.divider()
 
 if page == "Home":
 
-    st.markdown("""
-    <div class="hero">
-        <p class="section-label">THE CAMPUS MARKETPLACE</p>
-        <h1>Good outfits.<br>Better prices.</h1>
-        <p>Discover, rent, buy, and trade clothing with fellow Hokies.</p>
-    </div>
-    """, unsafe_allow_html=True)
+    # HOMEPAGE PHOTO CAROUSEL
+    carousel_images = [
+        "assets/carousel1.jpg",
+        "assets/carousel2.jpg",
+        "assets/carousel3.jpg"
+    ]
 
+    if "carousel_index" not in st.session_state:
+        st.session_state.carousel_index = 0
+
+    left_arrow, photo, right_arrow = st.columns([1, 10, 1])
+
+    with left_arrow:
+        st.write("")
+        st.write("")
+        if st.button("←", key="carousel_prev"):
+            st.session_state.carousel_index = (
+                st.session_state.carousel_index - 1
+            ) % len(carousel_images)
+
+    with photo:
+        st.image(
+            carousel_images[st.session_state.carousel_index],
+            use_container_width=True
+        )
+
+    with right_arrow:
+        st.write("")
+        st.write("")
+        if st.button("→", key="carousel_next"):
+            st.session_state.carousel_index = (
+                st.session_state.carousel_index + 1
+            ) % len(carousel_images)
     st.markdown(
         '<p class="section-label">FIND YOUR STYLE</p>',
         unsafe_allow_html=True
@@ -813,6 +859,74 @@ elif page == "My Listings":
         st.info("You haven't posted any clothing yet.")
 
         st.write("Visit Sell an Item to create your first listing!")
+
+
+# -------------------------
+# SIGN IN PAGE
+# -------------------------
+elif page == "Sign In":
+
+    st.title("Welcome to VT Closet")
+    st.write("Sign in or create an account to access your campus closet.")
+
+    if st.session_state.get("user"):
+        st.success(f"You're signed in as {st.session_state['user'].email}")
+
+        if st.button("Sign Out"):
+            supabase.auth.sign_out()
+            del st.session_state["user"]
+            st.rerun()
+
+    else:
+        account_choice = st.radio(
+            "Choose an option",
+            ["Sign In", "Create Account"],
+            horizontal=True
+        )
+
+        with st.form("auth_form"):
+            email = st.text_input("Email Address")
+            password = st.text_input("Password", type="password")
+
+            submitted = st.form_submit_button(
+                account_choice,
+                use_container_width=True
+            )
+
+            if submitted:
+                if not email or not password:
+                    st.error("Please enter both your email and password.")
+
+                else:
+                    try:
+                        if account_choice == "Create Account":
+                            response = supabase.auth.sign_up({
+                                "email": email,
+                                "password": password
+                            })
+
+                            if response.session:
+                                st.session_state["user"] = response.user
+                                st.success("Account created successfully!")
+                                st.rerun()
+                            else:
+                                st.success(
+                                    "Account created! Check your email to confirm your account."
+                                )
+
+                        else:
+                            response = supabase.auth.sign_in_with_password({
+                                "email": email,
+                                "password": password
+                            })
+
+                            st.session_state["user"] = response.user
+                            st.success("Welcome back!")
+                            st.rerun()
+
+                    except Exception as e:
+                        st.error(f"Authentication failed: {e}")
+
 
 
 # -------------------------
